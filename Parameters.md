@@ -24,7 +24,11 @@ Process will run as usual, but changes won't be applied. This should be used to 
 
 ## -n,--only-new-files
 
+Remembers last successful execution and only considers files newer than that.
+
 ## -d,--filter-date \<arg>
+
+Only consider files newer than entered date. Format: dd.MM.yyyy-HH:mm:ss, eg. 20.03.2022-21:30:42
 
 ## -t,--threads \<arg>
 
